@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathTasksLibrary", "MathTasksLibrary.csproj", "{35408A65-DEFB-4C2B-9D0E-F044B9296E53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathTasksLibraryTests", "..\MathTasksLibraryTests\MathTasksLibraryTests.csproj", "{D1FCD7A1-5BE9-436C-8073-387FAFBCBE56}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35408A65-DEFB-4C2B-9D0E-F044B9296E53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35408A65-DEFB-4C2B-9D0E-F044B9296E53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35408A65-DEFB-4C2B-9D0E-F044B9296E53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35408A65-DEFB-4C2B-9D0E-F044B9296E53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1FCD7A1-5BE9-436C-8073-387FAFBCBE56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1FCD7A1-5BE9-436C-8073-387FAFBCBE56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1FCD7A1-5BE9-436C-8073-387FAFBCBE56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1FCD7A1-5BE9-436C-8073-387FAFBCBE56}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ADBDAB8B-020E-4CEC-8280-ACADAE4117B0}
+	EndGlobalSection
+EndGlobal

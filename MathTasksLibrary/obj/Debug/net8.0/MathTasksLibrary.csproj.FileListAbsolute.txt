@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\bin\Debug\net8.0\MathTasksLibrary.deps.json
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\bin\Debug\net8.0\MathTasksLibrary.dll
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\bin\Debug\net8.0\MathTasksLibrary.pdb
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\MathTasksLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\MathTasksLibrary.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\MathTasksLibrary.AssemblyInfo.cs
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\MathTasksLibrary.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\MathTasksLibrary.dll
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\refint\MathTasksLibrary.dll
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\MathTasksLibrary.pdb
+C:\Users\User\Desktop\Поддержка и тестирование программных модулей\Самостоятельная 1\project\MathTasksLibrary\obj\Debug\net8.0\ref\MathTasksLibrary.dll
